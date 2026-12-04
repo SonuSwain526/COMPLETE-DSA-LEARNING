@@ -313,6 +313,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [3331-find-subtree-sizes-after-changes](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3498-reverse-degree-of-a-string) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -441,6 +442,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [2161-partition-array-according-to-given-pivot](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2540-minimum-common-value](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2540-minimum-common-value) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3884-first-matching-character-from-both-ends) |
 ## Union-Find
 |  |
 | ------- |
