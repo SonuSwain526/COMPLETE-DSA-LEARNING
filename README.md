@@ -323,6 +323,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -456,6 +457,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2540-minimum-common-value](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2540-minimum-common-value) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3983-subsequence-after-one-replacement) |
 ## Union-Find
 |  |
 | ------- |
