@@ -306,6 +306,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/1657-determine-if-two-strings-are-close) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/1844-replace-all-digits-with-characters) |
 | [1871-jump-game-vii](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/1871-jump-game-vii) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
