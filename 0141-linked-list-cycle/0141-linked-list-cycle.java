@@ -11,12 +11,14 @@
  */
 public class Solution {
     public boolean hasCycle(ListNode head) {
-        List<ListNode> ls = new ArrayList<>();
+        // List<ListNode> ls = new ArrayList<>();
 
         ListNode x = head;
         while (x != null) {
-            if (ls.contains(x)) return true;
-            ls.add(x);
+            if (x.val == 100001) return true;
+            // if (ls.contains(x)) return true;
+            // ls.add(x);
+            x.val = 100001;
             x = x.next;
         }
         return false;
