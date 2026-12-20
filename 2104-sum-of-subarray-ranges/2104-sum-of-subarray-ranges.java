@@ -1,79 +1,69 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
-        Stack<Integer> s =new Stack<>();
+        Stack<Integer> st = new Stack<>();
+
         int n = nums.length;
-        int[] pse = new int[n];
-        int[] fse = new int[n];
+        int[] nge = new int[n];
         int[] pge = new int[n];
-        int[] fge = new int[n];
+        int[] nse = new int[n];
+        int[] pse = new int[n];
 
-        for(int i = 0; i < n; i++){
-            while(!s.isEmpty() && nums[s.peek()] > nums[i]){
-                s.pop();
-            }
+        // Next Greater Element
+        for (int i = n - 1; i >= 0; i--) {
+            while (!st.isEmpty() && nums[i] > nums[st.peek()])
+                st.pop();
 
-            if(s.isEmpty()) pse[i] = -1;
-            else{
-                pse[i] = s.peek();
-            }
-            s.push(i);
-
-        }
-            
-        s = new Stack<>();
-        for(int i = n-1; i >= 0; i--){
-            while(!s.isEmpty() && nums[s.peek()] >= nums[i]){
-                s.pop();
-            }
-
-            if(s.isEmpty()) fse[i] = n;
-            else{
-                fse[i] = s.peek();
-            }
-            s.push(i);
-
+            nge[i] = st.isEmpty() ? n : st.peek();
+            st.push(i);
         }
 
-        s = new Stack<>();
-        for(int i = 0; i < n; i++){
-            while(!s.isEmpty() && nums[s.peek()] < nums[i]){
-                s.pop();
-            }
+        st = new Stack<>();
 
-            if(s.isEmpty()) pge[i] = -1;
-            else{
-                pge[i] = s.peek();
-            }
-            s.push(i);
+        // Previous Greater Element
+        for (int i = 0; i < n; i++) {
+            while (!st.isEmpty() && nums[i] >= nums[st.peek()])
+                st.pop();
 
+            pge[i] = st.isEmpty() ? -1 : st.peek();
+            st.push(i);
         }
 
-        s = new Stack<>();
-        for(int i = n-1; i >= 0; i--){
-            while(!s.isEmpty() && nums[s.peek()] <= nums[i]){
-                s.pop();
-            }
+        st = new Stack<>();
 
-            if(s.isEmpty()) fge[i] = n;
-            else{
-                fge[i] = s.peek();
-            }
-            s.push(i);
+        // Next Smaller Element
+        for (int i = n - 1; i >= 0; i--) {
+            while (!st.isEmpty() && nums[i] < nums[st.peek()])
+                st.pop();
 
+            nse[i] = st.isEmpty() ? n : st.peek();
+            st.push(i);
         }
 
-        long sm = 0;
-        long lr = 0;
-        for(int i = 0; i < n; i++){
-            long lastSm = i - pse[i];
-            long futSm = fse[i] - i;
-            long lastLr = pge[i] - i;
-            long futLr = i - fge[i];
+        st = new Stack<>();
 
-            sm = (sm + (lastSm * futSm * nums[i]));
-            lr = (lr + (lastLr * futLr * nums[i]));
+        // Previous Smaller Element
+        for (int i = 0; i < n; i++) {
+            while (!st.isEmpty() && nums[i] <= nums[st.peek()])
+                st.pop();
+
+            pse[i] = st.isEmpty() ? -1 : st.peek();
+            st.push(i);
         }
 
-        return (lr - sm);
+        long minSum = 0;
+        long maxSum = 0;
+
+        for (int i = 0; i < n; i++) {
+            long leftSm = i - pse[i];
+            long rightSm = nse[i] - i;
+
+            long leftGr = i - pge[i];
+            long rightGr = nge[i] - i;
+
+            minSum += leftSm * rightSm * nums[i];
+            maxSum += leftGr * rightGr * nums[i];
+        }
+
+        return maxSum - minSum;
     }
 }
