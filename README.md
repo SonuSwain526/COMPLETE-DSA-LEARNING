@@ -802,6 +802,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [0062-unique-paths](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
@@ -1239,4 +1240,8 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0141-linked-list-cycle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
