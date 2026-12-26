@@ -187,6 +187,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3903-smallest-stable-index-i) |
@@ -253,6 +254,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
@@ -438,6 +440,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [3718-smallest-missing-multiple-of-k](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3934-smallest-unique-subarray) |
 ## Monotonic Stack
 |  |
@@ -510,6 +513,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [3360-stone-removal-game](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
