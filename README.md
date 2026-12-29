@@ -177,6 +177,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [3471-find-the-largest-almost-missing-integer](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3483-unique-3-digit-even-numbers) |
 | [3525-find-x-value-of-array-ii](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3665-twisted-mirror-path-count](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3665-twisted-mirror-path-count) |
@@ -592,6 +593,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3665-twisted-mirror-path-count) |
 ## Linked List
 |  |
@@ -707,6 +709,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [0231-power-of-two](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0231-power-of-two) |
 | [1386-cinema-seat-allocation](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/1386-cinema-seat-allocation) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Breadth-First Search
 |  |
@@ -1072,6 +1075,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Enumeration
 |  |
 | ------- |
@@ -1121,6 +1125,7 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 | [0802-find-eventual-safe-states](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -1256,4 +1261,8 @@ im gonna add all my stuffs that im doing dailly in basis, basically im pushing m
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SonuSwain526/COMPLETE-DSA-LEARNING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
